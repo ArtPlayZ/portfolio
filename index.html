@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0b1020">
-  <meta name="description" content="Портфолио ArtPlayZ: веб-разработка, Python, Kotlin и автоматизация.">
-  <title>ArtPlayZ — разработка и проекты</title>
+  <meta name="theme-color" content="#f5f4ef">
+  <meta name="description" content="ArtPlayZ — портфолио FullStack-разработчика. Веб-приложения, сайты, инструменты и автоматизация.">
+  <title>ArtPlayZ — разработка цифровых продуктов</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -13,94 +13,109 @@
   <script defer src="./assets/js/main.js"></script>
 </head>
 <body>
-  <div class="ambient ambient-one"></div>
-  <div class="ambient ambient-two"></div>
-  <header class="site-header">
-    <a class="brand" href="#top" aria-label="На главную"><span class="brand-mark">A</span><span>artplay<span class="brand-dot">.</span></span></a>
-    <button class="menu-toggle" aria-label="Открыть меню" aria-expanded="false"><span></span><span></span></button>
-    <nav class="nav" aria-label="Основная навигация">
-      <a href="#projects">Проекты</a>
-      <a href="#about">Обо мне</a>
-      <a href="#contact" class="nav-cta">Связаться <span>↗</span></a>
-    </nav>
-  </header>
+<header class="header">
+  <a class="brand" href="#top" aria-label="ArtPlayZ, главная">ArtPlayZ<span>.</span></a>
+  <button class="menu-toggle" aria-label="Открыть меню" aria-expanded="false"><i></i><i></i></button>
+  <nav class="nav" aria-label="Основная навигация">
+    <a href="#projects">Проекты</a><a href="#about">Обо мне</a><a href="#contact">Контакты</a>
+    <a class="nav-order" href="https://kwork.ru/user/n003" target="_blank" rel="noreferrer">Заказать на Kwork ↗</a>
+  </nav>
+</header>
+<main id="top">
+  <section class="hero wrap">
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="dot"></span> FULLSTACK DEVELOPMENT · AUTOMATION</p>
+      <h1>Разработка,<br><em>которая решает задачи.</em></h1>
+      <p class="lead">Создаю сайты, веб-приложения, инструменты и автоматизацию. Прорабатываю логику и архитектуру, собираю интерфейс и довожу проект до рабочего состояния.</p>
+      <div class="hero-actions">
+        <a class="button primary" href="https://kwork.ru/user/n003" target="_blank" rel="noreferrer">Написать на Kwork <span>↗</span></a>
+        <a class="button secondary" href="#projects">Смотреть проекты <span>↓</span></a>
+      </div>
+      <div class="stack-line">JAVA · SPRING BOOT · REACT · PYTHON · FASTAPI · FLASK · C# · SQL</div>
+    </div>
+    <aside class="hero-note">
+      <span class="note-index">ARTPLAYZ / PORTFOLIO</span>
+      <p>От идеи и структуры<br>до работающего продукта.</p>
+      <span class="note-foot">SELECTED WORKS — 2026</span>
+    </aside>
+  </section>
 
-  <main id="top">
-    <section class="hero section-wrap">
-      <div class="hero-copy">
-        <div class="eyebrow"><span class="status-dot"></span> ОТКРЫТ К ИНТЕРЕСНЫМ ЗАДАЧАМ</div>
-        <h1>Создаю цифровые<br><span class="gradient-text">решения.</span></h1>
-        <p class="hero-lead">Разработка веб-интерфейсов, программных инструментов и автоматизации. От логики и архитектуры до работающего продукта.</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="#projects">Смотреть проекты <span>↓</span></a>
-          <a class="button button-quiet" href="https://github.com/ArtPlayZ" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
+  <section class="projects wrap" id="projects">
+    <div class="section-head"><div><p class="eyebrow">01 / ПРАКТИКА</p><h2>Избранные проекты<span>.</span></h2></div><p class="section-intro">Реальные интерфейсы из репозиториев. Открой превью, изучи исходники или забери релиз.</p></div>
+    <div class="project-list">
+      <article class="project">
+        <div class="project-meta"><span>01 / PYTHON · WEB APP</span><span class="kind">Математический инструмент</span></div>
+        <a class="shot-link" href="https://github.com/ArtPlayZ/mathsolver/blob/main/screenshots/home-desktop.png" target="_blank" rel="noreferrer" aria-label="Открыть скриншот MathSolver">
+          <img class="shot desktop-shot" src="./assets/projects/mathsolver-desktop.png" alt="Реальный скриншот интерфейса MathSolver на компьютере" loading="lazy">
+        </a>
+        <div class="project-bottom">
+          <div class="project-copy"><h3>MathSolver</h3><p>Математический движок с веб-интерфейсом и CLI: вычисления, численное решение уравнений и неравенств, линейные системы 2×2 и построение графиков.</p><div class="tags"><span>Python</span><span>HTTP API</span><span>CLI</span></div></div>
+          <div class="project-actions"><a href="https://github.com/ArtPlayZ/mathsolver" target="_blank" rel="noreferrer">Исходный код ↗</a><a href="https://github.com/ArtPlayZ/mathsolver/tree/main/screenshots" target="_blank" rel="noreferrer">Все скриншоты ↗</a></div>
         </div>
-        <div class="hero-meta"><span>PYTHON</span><i></i><span>JAVASCRIPT</span><i></i><span>KOTLIN</span></div>
-      </div>
-      <div class="hero-art" aria-label="Абстрактная иллюстрация кода">
-        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
-        <div class="core-card">
-          <div class="core-top"><span></span><span></span><span></span><small>BUILD / CREATE</small></div>
-          <div class="code-lines"><b><em>01</em> <span>const</span> idea = "problem";</b><b><em>02</em> <span>function</span> <strong>solve</strong>() {</b><b><em>03</em> &nbsp;&nbsp;return <i>makeItWork</i>();</b><b><em>04</em> }</b><b><em>05</em> <label>→ shipped</label></b></div>
-          <div class="core-bottom"><span>STATUS</span><strong><i></i> IN PROGRESS</strong></div>
+      </article>
+
+      <article class="project">
+        <div class="project-meta"><span>02 / KOTLIN · MINECRAFT</span><span class="kind">Плагин для Paper</span></div>
+        <div class="release-panel"><div class="release-mark">PC</div><div><span class="release-label">LATEST RELEASE · V1.0.0</span><strong>ProgressiveClans</strong><p>Кланы, территории, чат и каталог из 60 особых улучшений с экономической системой.</p></div><a class="release-download" href="https://github.com/ArtPlayZ/ProgressiveClans/releases/tag/v1.0.0" target="_blank" rel="noreferrer">Открыть релиз ↗</a></div>
+        <div class="project-bottom">
+          <div class="project-copy"><h3>ProgressiveClans</h3><p>Плагин для Minecraft Paper с хранением данных в SQLite, управлением кланами и GUI-каталогом улучшений.</p><div class="tags"><span>Kotlin</span><span>Paper API</span><span>SQLite</span><span>Gradle</span></div></div>
+          <div class="project-actions"><a href="https://github.com/ArtPlayZ/ProgressiveClans" target="_blank" rel="noreferrer">Исходный код ↗</a><a href="https://github.com/ArtPlayZ/ProgressiveClans/releases" target="_blank" rel="noreferrer">Релизы ↗</a></div>
         </div>
-        <div class="floating-tag tag-top">логика <span>+</span> дизайн</div>
-        <div class="floating-tag tag-bottom"><span>✳</span> меньше рутины, больше результата</div>
-      </div>
-      <div class="hero-scroll"><span></span> ЛИСТАЙ НИЖЕ</div>
-    </section>
+      </article>
 
-    <section class="ticker" aria-label="Направления работы"><div class="ticker-track"><span>WEB DEVELOPMENT</span><b>✳</b><span>AUTOMATION</span><b>✳</b><span>SOFTWARE</span><b>✳</b><span>WEB DEVELOPMENT</span><b>✳</b><span>AUTOMATION</span><b>✳</b><span>SOFTWARE</span><b>✳</b></div></section>
+      <article class="project">
+        <div class="project-meta"><span>03 / FRONTEND · WEBSITE</span><span class="kind">Сайт услуг</span></div>
+        <a class="shot-link" href="https://github.com/ArtPlayZ/windows-site/blob/main/screenshots/home-desktop.png" target="_blank" rel="noreferrer" aria-label="Открыть скриншот Windows Site">
+          <img class="shot" src="./assets/projects/windows-desktop.png" alt="Реальный скриншот сайта оконной компании" loading="lazy">
+        </a>
+        <div class="mobile-shot-row"><span>МОБИЛЬНАЯ ВЕРСИЯ</span><a href="./assets/projects/windows-mobile.png" target="_blank">Открыть скриншот ↗</a></div>
+        <div class="project-bottom">
+          <div class="project-copy"><h3>Windows Site</h3><p>Демонстрационный сайт компании по установке окон: презентация услуг, калькулятор стоимости, квиз и формы обратной связи.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><small class="note">Формы демонстрационные, отправка заявок не подключена.</small></div>
+          <div class="project-actions"><a href="https://github.com/ArtPlayZ/windows-site" target="_blank" rel="noreferrer">Исходный код ↗</a><a class="demo-link" href="https://artplayz.github.io/windows-site/" target="_blank" rel="noreferrer">Открыть демо ↗</a></div>
+        </div>
+      </article>
 
-    <section class="projects section-wrap" id="projects">
-      <div class="section-heading">
-        <div><div class="eyebrow">01 / ИЗБРАННОЕ</div><h2>Проекты<span class="accent">.</span></h2></div>
-        <p>Не просто список технологий. Здесь несколько вещей, которые можно открыть, изучить и запустить.</p>
-      </div>
-      <div class="project-grid">
-        <article class="project-card project-featured">
-          <div class="project-top"><span class="project-index">01 — PYTHON</span><span class="project-symbol">∑</span></div>
-          <div class="project-visual math-visual"><div class="math-equation">f(x) = x² − 4</div><div class="math-graph"><span></span><span></span><span></span></div><div class="math-caption">MATH / ENGINE</div></div>
-          <div class="project-info"><div class="project-title-row"><h3>MathSolver</h3><span class="project-type">Инструмент</span></div><p>Математический движок с веб-интерфейсом и CLI: вычисления, численное решение уравнений и неравенств, системы 2×2 и графики.</p><div class="tags"><span>Python</span><span>HTTP API</span><span>Math</span></div><a class="project-link" href="https://github.com/ArtPlayZ/mathsolver" target="_blank" rel="noreferrer">Исходный код <span>↗</span></a></div>
-        </article>
-        <article class="project-card">
-          <div class="project-top"><span class="project-index">02 — KOTLIN</span><span class="project-symbol">⌘</span></div>
-          <div class="project-visual clan-visual"><div class="clan-emblem">✦</div><div class="clan-lines"><span></span><span></span><span></span></div><div class="visual-caption">CLAN SYSTEM / PAPER</div></div>
-          <div class="project-info"><div class="project-title-row"><h3>ProgressiveClans</h3><span class="project-type">Minecraft</span></div><p>Плагин для Paper: кланы, территории, чат, GUI-каталог улучшений и система экономики.</p><div class="tags"><span>Kotlin</span><span>Paper</span><span>SQLite</span></div><a class="project-link" href="https://github.com/ArtPlayZ/ProgressiveClans" target="_blank" rel="noreferrer">Исходный код <span>↗</span></a></div>
-        </article>
-        <article class="project-card">
-          <div class="project-top"><span class="project-index">03 — FRONTEND</span><span class="project-symbol">⌗</span></div>
-          <div class="project-visual window-visual"><div class="browser-bar"><i></i><i></i><i></i></div><div class="window-house"><span></span><b></b></div><div class="visual-caption">WINDOWS / LANDING PAGE</div></div>
-          <div class="project-info"><div class="project-title-row"><h3>Windows Site</h3><span class="project-type">Сайт</span></div><p>Демонстрационный сайт оконной компании с калькулятором, квизом и формами обратной связи.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><a class="project-link" href="https://github.com/ArtPlayZ/windows-site" target="_blank" rel="noreferrer">Исходный код <span>↗</span></a></div>
-        </article>
-        <article class="project-card">
-          <div class="project-top"><span class="project-index">04 — FRONTEND</span><span class="project-symbol">✳</span></div>
-          <div class="project-visual beauty-visual"><div class="beauty-orb"></div><div class="beauty-type">skin<br>care.</div><div class="visual-caption">BEAUTY / EXPERIENCE</div></div>
-          <div class="project-info"><div class="project-title-row"><h3>Cosmetology Site</h3><span class="project-type">Сайт</span></div><p>Демонстрационный сайт салона косметологии с каталогом услуг и сценариями подбора ухода.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><a class="project-link" href="https://github.com/ArtPlayZ/cosmetology-site" target="_blank" rel="noreferrer">Исходный код <span>↗</span></a></div>
-        </article>
-        <article class="project-card project-wide">
-          <div class="project-top"><span class="project-index">05 — JAVASCRIPT</span><span class="project-symbol">⇄</span></div>
-          <div class="project-visual currency-visual"><div class="currency-row"><b>USD</b><strong>1.00</strong></div><div class="currency-arrow">↕</div><div class="currency-row"><b>EUR</b><strong>0.92</strong></div><div class="visual-caption">CURRENCY / CONVERTER</div></div>
-          <div class="project-info"><div class="project-title-row"><h3>Currency Converter</h3><span class="project-type">Утилита</span></div><p>Лёгкий конвертер валют с проверкой ввода и тестами. Использует демонстрационные фиксированные курсы, а не актуальные рыночные котировки.</p><div class="tags"><span>JavaScript</span><span>Node.js Tests</span><span>No dependencies</span></div><a class="project-link" href="https://github.com/ArtPlayZ/currency-converter" target="_blank" rel="noreferrer">Исходный код <span>↗</span></a></div>
-        </article>
-      </div>
-      <div class="projects-foot"><span>БОЛЬШЕ КОДА И ЭКСПЕРИМЕНТОВ</span><a href="https://github.com/ArtPlayZ?tab=repositories" target="_blank" rel="noreferrer">Все публичные репозитории <span>↗</span></a></div>
-    </section>
+      <article class="project">
+        <div class="project-meta"><span>04 / FRONTEND · WEBSITE</span><span class="kind">Сайт косметологии</span></div>
+        <a class="shot-link" href="https://github.com/ArtPlayZ/cosmetology-site/blob/main/screenshots/home-desktop.png" target="_blank" rel="noreferrer" aria-label="Открыть скриншот Cosmetology Site">
+          <img class="shot" src="./assets/projects/cosmetology-desktop.png" alt="Реальный скриншот сайта косметологии" loading="lazy">
+        </a>
+        <div class="mobile-shot-row"><span>МОБИЛЬНАЯ ВЕРСИЯ</span><a href="./assets/projects/cosmetology-mobile.png" target="_blank">Открыть скриншот ↗</a></div>
+        <div class="project-bottom">
+          <div class="project-copy"><h3>Cosmetology Site</h3><p>Многостраничный frontend сайта салона: каталог услуг, информационные разделы и сценарии подбора ухода и записи.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><small class="note">Демонстрационный frontend, backend записи не подключён.</small></div>
+          <div class="project-actions"><a href="https://github.com/ArtPlayZ/cosmetology-site" target="_blank" rel="noreferrer">Исходный код ↗</a><a class="demo-link" href="https://artplayz.github.io/cosmetology-site/" target="_blank" rel="noreferrer">Открыть демо ↗</a></div>
+        </div>
+      </article>
 
-    <section class="about section-wrap" id="about">
-      <div class="about-label"><div class="eyebrow">02 / ПОДХОД</div><h2>Думаю о задаче,<br><span class="gradient-text">а не только о коде.</span></h2></div>
-      <div class="about-copy"><p class="about-lead">Мне интересно разбираться, как система должна работать целиком: какие у неё сценарии, ограничения, связи и что в итоге получит пользователь.</p><div class="principles"><div><span>01</span><p><b>Сначала логика</b><br>Разобраться в проблеме и продумать структуру до реализации.</p></div><div><span>02</span><p><b>Затем реализация</b><br>Собирать решение из понятных компонентов и проверять ключевые сценарии.</p></div><div><span>03</span><p><b>Честный результат</b><br>Показывать, что действительно работает, а что пока является демонстрацией.</p></div></div></div>
-    </section>
+      <article class="project">
+        <div class="project-meta"><span>05 / JAVASCRIPT · UTILITY</span><span class="kind">Веб-инструмент</span></div>
+        <a class="shot-link" href="https://github.com/ArtPlayZ/currency-converter/blob/main/screenshots/home-desktop.png" target="_blank" rel="noreferrer" aria-label="Открыть скриншот Currency Converter">
+          <img class="shot" src="./assets/projects/currency-desktop.png" alt="Реальный скриншот конвертера валют" loading="lazy">
+        </a>
+        <div class="mobile-shot-row"><span>МОБИЛЬНАЯ ВЕРСИЯ</span><a href="./assets/projects/currency-mobile.png" target="_blank">Открыть скриншот ↗</a></div>
+        <div class="project-bottom">
+          <div class="project-copy"><h3>Currency Converter</h3><p>Конвертер валют на чистом JavaScript: выбор валют, обмен направлений, проверка ввода и тесты логики.</p><div class="tags"><span>JavaScript</span><span>Node.js Tests</span><span>No dependencies</span></div><small class="note">Использует фиксированные демонстрационные курсы, не актуальные котировки.</small></div>
+          <div class="project-actions"><a href="https://github.com/ArtPlayZ/currency-converter" target="_blank" rel="noreferrer">Исходный код ↗</a><a class="demo-link" href="https://artplayz.github.io/currency-converter/" target="_blank" rel="noreferrer">Открыть демо ↗</a></div>
+        </div>
+      </article>
 
-    <section class="contact section-wrap" id="contact">
-      <div class="eyebrow">03 / КОНТАКТ</div>
-      <h2>Есть задача?<br><span class="gradient-text">Обсудим решение.</span></h2>
-      <p>Открыт к небольшим проектам, автоматизации и веб-разработке.</p>
-      <a class="button button-primary" href="https://github.com/ArtPlayZ" target="_blank" rel="noreferrer">Написать через GitHub <span>↗</span></a>
-      <div class="contact-orbit"></div>
-    </section>
-  </main>
+      <article class="project case-project">
+        <div class="project-meta"><span>06 / PRIVATE CASE</span><span class="kind">Закрытая разработка</span></div>
+        <div class="case-panel"><span class="case-number">CASE 06</span><strong>Лицейская библиотека</strong><p>Закрытый проект. Показываю только интерфейс и описание, без публикации исходного кода.</p><span class="case-status">ИСХОДНИКИ НЕ ПУБЛИКУЮТСЯ</span></div>
+        <div class="project-bottom">
+          <div class="project-copy"><h3>Lyceum Library Project</h3><p>Отдельный кейс закрытой разработки. Подробное описание и скриншоты будут добавлены после отбора материалов, которые можно публиковать.</p><div class="tags"><span>Private project</span><span>UI case study</span></div></div>
+          <div class="project-actions"><span class="disabled-link">Закрытый исходный код</span></div>
+        </div>
+      </article>
+    </div>
+    <div class="all-repos"><span>Больше экспериментов и исходного кода</span><a href="https://github.com/ArtPlayZ?tab=repositories" target="_blank" rel="noreferrer">Все публичные репозитории на GitHub ↗</a></div>
+  </section>
 
-  <footer class="footer section-wrap"><a class="brand" href="#top"><span class="brand-mark">A</span><span>artplay<span class="brand-dot">.</span></span></a><span>Сделано с вниманием к деталям.</span><span>© <span id="year"></span> ArtPlayZ</span></footer>
-</body>
-</html>
+  <section class="about wrap" id="about">
+    <p class="eyebrow">02 / ОБО МНЕ</p>
+    <div><h2>FullStack-разработка<br>и системный подход.</h2><p class="about-lead">Работаю с веб-приложениями, backend и frontend, API, базами данных и автоматизацией. Вникаю в задачу, проектирую взаимодействия и продумываю структуру до реализации.</p><div class="skill-groups"><div><b>Backend</b><span>Java · Spring Boot · Python · FastAPI · Flask · Django · C#</span></div><div><b>Frontend</b><span>React · JavaScript · HTML · CSS</span></div><div><b>Data & integration</b><span>SQL · PostgreSQL · MySQL · SQLite · REST API</span></div></div></div>
+  </section>
+  <section class="contact wrap" id="contact"><div><p class="eyebrow">03 / СВЯЗЬ</p><h2>Обсудим твою задачу?</h2><p>Напиши, что нужно сделать. Обсудим требования и подход к реализации.</p></div><div class="contact-actions"><a class="button primary" href="https://kwork.ru/user/n003" target="_blank" rel="noreferrer">Заказать на Kwork ↗</a><a href="mailto:n@nb9.ru">n@nb9.ru ↗</a><a href="https://github.com/ArtPlayZ" target="_blank" rel="noreferrer">GitHub ↗</a></div></section>
+</main>
+<footer class="footer wrap"><a class="brand" href="#top">ArtPlayZ<span>.</span></a><span>© <span id="year"></span> ArtPlayZ</span><a href="https://kwork.ru/user/n003" target="_blank" rel="noreferrer">Kwork ↗</a></footer>
+</body></html>
